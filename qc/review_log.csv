@@ -1,0 +1,14 @@
+image,issue,status,reason,reviewer
+d22_wa13.jpg,Independent annotation assigned the child person to S5 instead of S3,fixed,Image review confirms the child person is in S3; final OMS uses S3.,Nguyen Quang Thuc
+d22_wa13.jpg,Independent annotation set can_review=true,fixed,Final decision is can_review=false because the child/seat evidence is sufficiently clear after review.,Nguyen Quang Thuc
+d22_wa15.jpg,Independent annotation set can_review=true,fixed,Final decision is can_review=false by reviewer decision.,Nguyen Quang Thuc
+d22_wa13.jpg,R_CHILD_REVIEW_FLAG: child box has can_review=false,ignored,Reviewer confirmed the age label and intentionally finalized can_review=false; no unresolved annotation error.,Nguyen Quang Thuc
+d22_wa15.jpg,R_CHILD_REVIEW_FLAG: child box has can_review=false,ignored,Reviewer confirmed the age label and intentionally finalized can_review=false; no unresolved annotation error.,Nguyen Quang Thuc
+d22_wa09.jpg,child_seat box had no sufficient visual basis, fixed,Removed the child_seat box; the final OMS keeps the adult person at S5 only.,Nguyen Quang Thuc
+d22_wa09.jpg,R_SCOPE pose warning: person is identifiable but fewer than 6 visible keypoints,confirmed,Pose is required for w09, but the person lacks sufficient visible keypoints for valid scope; reason and evidence recorded for reviewer/Coach.,Nguyen Quang Thuc
+d22_wa04.jpg,R_CHILD_REVIEW_FLAG: reviewed child has can_review=false,ignored,Reviewer inspected the child and confirmed the age/seat annotation; no further change required.,Nguyen Quang Thuc
+d22_wa05.jpg,R_CHILD_REVIEW_FLAG: reviewed child has can_review=false,ignored,Reviewer inspected the child and confirmed the age/seat annotation; no further change required.,Nguyen Quang Thuc
+d22_wa08.jpg,R_CHILD_REVIEW_FLAG: reviewed child has can_review=false,ignored,Reviewer inspected the child and confirmed the age/seat annotation; no further change required.,Nguyen Quang Thuc
+d22_wa17.jpg,R_CHILD_REVIEW_FLAG: reviewed child has can_review=false,ignored,Reviewer inspected the child and confirmed the age/seat annotation; no further change required.,Nguyen Quang Thuc
+d22_wa18.jpg,R_CHILD_REVIEW_FLAG: reviewed child has can_review=false,ignored,Reviewer inspected the child and confirmed the age/seat annotation; no further change required.,Nguyen Quang Thuc
+d22_wa20.jpg,R_CHILD_REVIEW_FLAG: reviewed child has can_review=false,ignored,Reviewer inspected the child and confirmed the age/seat annotation; no further change required.,Nguyen Quang Thuc

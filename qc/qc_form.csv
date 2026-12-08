@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,OMS before/after checked for all 20 manifest images; review covered w11 w13 w15 w17.,Nguyen Quang Thuc
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,OMS before/after reviewed against the images and seat map; empty child seats retained.,Nguyen Quang Thuc
+3,Seat đúng seat map và trùng ghế có lý do?,yes,Seat attributes checked against zoe_rear; w13 child person finalized at S3.,Nguyen Quang Thuc
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,All flagged child cases were visually reviewed; w04 w05 w08 w13 w15 w17 w18 w20 are confirmed and finalized with can_review=false.,Nguyen Quang Thuc
+5,Belt khớp bằng chứng nhìn thấy?,yes,Belt values reviewed for the four independent-review images and retained where supported.,Nguyen Quang Thuc
+6,Item đủ cỡ và không phải bộ phận xe?,yes,Item boxes in the reviewed images were checked against visible objects.,Nguyen Quang Thuc
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,Box geometry and occlusion were reviewed; independent geometry differences were resolved in final OMS.,Nguyen Quang Thuc
+8,Đã lưu và export XML đủ thuộc tính?,yes,exports/after/oms.xml and exports/after/pose.xml created; checker/compare pass with 0 ERROR; w09 pose scope evidence is recorded in review_log.csv.,Nguyen Quang Thuc
