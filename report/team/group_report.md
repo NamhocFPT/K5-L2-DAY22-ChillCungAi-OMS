@@ -26,3 +26,16 @@ python -m oms_lab compare --before reports/before --after reports/after --out re
 ```
 
 After: `n_images=20`, `n_boxes=40`, `n_poses=9`, `n_error=0`, `n_review=9`. Trước khi nộp, chạy `python -m oms_lab strip-metadata` và `python -m oms_lab verify-submission`.
+
+## Bonus — checklist QC trực quan
+
+Nhóm có công cụ riêng [`src/bonus_qc.py`](../../src/bonus_qc.py). Công cụ đọc OMS XML và pose XML, tạo checklist theo từng ảnh ở dạng CSV/HTML, cảnh báo child chưa bật `can_review`, ghế trẻ không có child và pose dưới scope. Reviewer dùng checklist để mở ảnh gốc, xác nhận bằng mắt và ghi quyết định vào `qc/review_log.csv`. Công cụ chỉ phát hiện tín hiệu cấu trúc từ XML, không tự kết luận người/tuổi/belt đúng sai.
+
+Lệnh chạy lại:
+
+```text
+\.venv\Scripts\python.exe src/bonus_qc.py --input exports/after/oms.xml --pose exports/after/pose.xml --out reports/bonus_qc
+\.venv\Scripts\python.exe -m pytest tests/test_bonus_qc.py -q
+```
+
+Đầu ra: `reports/bonus_qc/review_checklist.csv` và `reports/bonus_qc/review_checklist.html`. Test tình huống liên quan đến ghế trẻ trống và pose chưa đủ scope đã pass.
